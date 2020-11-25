@@ -86,6 +86,6 @@ this is from After Step Execution : {my name=hyecheon}
 2020-11-26 00:51:56.912  INFO 16080 --- [           main] o.s.batch.core.step.AbstractStep         : Step: [step1] executed in 11ms
 after starting the Job - Job Execution Context {my name=hyecheon}
 ```
-> hello world job 안에 step 이 실행 되고 step의 Tasklet이 실행된다.
+> hello world job 안에 step 이 실행 되고 step의 Tasklet이 실행된다.  
 > 실행된 job의 executionContext 의 값이 step 에서도 동일한 값으로 설정된 것을 확인 할 수 있다.  
 > 즉 하나의 실행 단위로 Context를 사용 가능하다.
